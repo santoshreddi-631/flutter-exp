@@ -1,0 +1,23 @@
+name: flutter_lab
+description: "All 10 Flutter Lab experiments in one project. Run any with: flutter run -t lib/expN.dart"
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Required by Experiment 5 (b) - setState and Provider
+  provider: ^6.1.5+1
+  # Required by Experiment 9 - REST API fetch
+  http: ^1.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
